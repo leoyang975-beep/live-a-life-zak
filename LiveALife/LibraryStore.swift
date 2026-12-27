@@ -18,7 +18,7 @@ final class LibraryStore: ObservableObject {
         load()
     }
 
-    static var defaultRoot: URL {
+    nonisolated static var defaultRoot: URL {
         let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first
             ?? FileManager.default.temporaryDirectory
         return docs.appendingPathComponent("LiveALifeLibrary", isDirectory: true)
