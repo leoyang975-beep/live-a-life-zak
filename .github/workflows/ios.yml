@@ -14,11 +14,16 @@ jobs:
         run: python3 scripts/generate-icon.py
       - name: Build for simulator
         run: |
+          set +e
           xcodebuild build \
             -project LiveALife.xcodeproj \
             -scheme LiveALife \
             -destination 'generic/platform=iOS Simulator' \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO > build.log 2>&1
+          code=$?
+          grep -E 'error:|Error:' build.log | head -40 | while IFS= read -r line; do echo "::error::$line"; done
+          tail -40 build.log
+          exit $code
       - name: Run unit tests
         run: |
           xcodebuild test \
@@ -37,6 +42,7 @@ jobs:
         run: python3 scripts/generate-icon.py
       - name: Build unsigned device app
         run: |
+          set +e
           xcodebuild build \
             -project LiveALife.xcodeproj \
             -scheme LiveALife \
@@ -44,7 +50,11 @@ jobs:
             -destination 'generic/platform=iOS' \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
-            CODE_SIGNING_REQUIRED=NO
+            CODE_SIGNING_REQUIRED=NO > build.log 2>&1
+          code=$?
+          grep -E 'error:|Error:' build.log | head -40 | while IFS= read -r line; do echo "::error::$line"; done
+          tail -40 build.log
+          exit $code
       - name: Package IPA
         run: |
           APP_PATH=$(find build/Build/Products -name 'LiveALife.app' -type d | head -n 1)
