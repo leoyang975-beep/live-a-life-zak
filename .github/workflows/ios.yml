@@ -30,12 +30,17 @@ jobs:
           exit $code
       - name: Run unit tests
         run: |
+          set +e
           xcodebuild test \
             -project LiveALife.xcodeproj \
             -scheme LiveALife \
             -destination 'platform=iOS Simulator,name=iPhone 16' \
             -only-testing:LiveALifeTests \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO > test.log 2>&1
+          code=$?
+          grep -E 'error:|failed|Failing tests|TEST FAILED' test.log | head -40 | while IFS= read -r line; do echo "::error::$line"; done
+          tail -40 test.log
+          exit $code
 
   ipa:
     name: Unsigned IPA for iloader
