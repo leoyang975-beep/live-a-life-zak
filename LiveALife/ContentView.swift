@@ -75,7 +75,7 @@ struct ContentView: View {
                 .font(.caption.weight(.semibold))
                 .tracking(3)
                 .foregroundStyle(Color.clay)
-            Text("I was here.\nI lived.")
+            Text("Live it.\nKeep it.")
                 .font(.serif(.largeTitle, weight: .semibold))
                 .foregroundStyle(Color.ink)
                 .lineSpacing(2)

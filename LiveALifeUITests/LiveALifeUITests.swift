@@ -5,8 +5,8 @@ final class LiveALifeUITests: XCTestCase {
         let app = XCUIApplication()
         app.launch()
 
-        XCTAssertTrue(app.staticTexts["I was here.\nI lived."].waitForExistence(timeout: 5)
-            || app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'I was here'")).firstMatch.exists)
+        XCTAssertTrue(app.staticTexts["Live it.\nKeep it."].waitForExistence(timeout: 5)
+            || app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'Live it'")).firstMatch.exists)
         XCTAssertTrue(app.buttons["Begin a new page"].exists)
     }
 }
