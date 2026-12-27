@@ -55,8 +55,41 @@ enum FollowUpGuard {
             for phrase in flippedPhrases where lowerQ.contains(phrase) {
                 return false
             }
+            // General flip check: if the source negates a verb
+            // ("did not laugh", "never cried") and the question uses
+            // that same verb positively, it flips the negation.
+            let questionNegated = [" not ", "n't", " never ", "没有", "没"]
+                .contains { lowerQ.contains($0) }
+            if !questionNegated {
+                for verb in negatedVerbs(in: lowerSource) {
+                    let stem = String(verb.prefix(max(4, verb.count - 2)))
+                    if lowerQ.contains(stem) {
+                        return false
+                    }
+                }
+            }
         }
         return true
+    }
+
+    /// Verbs the source explicitly negated: the word right after
+    /// "not" / "n't" / "never" ("did not laugh" -> "laugh").
+    static func negatedVerbs(in lowerSource: String) -> [String] {
+        let words = lowerSource
+            .components(separatedBy: CharacterSet.alphanumerics.inverted)
+            .filter { !$0.isEmpty }
+        var verbs: [String] = []
+        for (index, word) in words.enumerated() {
+            let isNegator = word == "not" || word == "never" || word.hasSuffix("n")
+                && index + 1 < words.count && words[index + 1] == "t"
+            if isNegator {
+                let verbIndex = word == "not" || word == "never" ? index + 1 : index + 2
+                if verbIndex < words.count {
+                    verbs.append(words[verbIndex])
+                }
+            }
+        }
+        return verbs
     }
 }
 
