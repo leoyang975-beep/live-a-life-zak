@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		F46C2A6337D07342A18BD88F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveALifeApp.swift; sourceTree = "<group>"; };
+		D6AF645875C48CE672DF17FE = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EF2E8DFD1A6E3581B41DFA07 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposeView.swift; sourceTree = "<group>"; };
+		1B59BCD6DEDB72C231944683 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
+		8FA8BD00A5B1AF286811A7CF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		F43AE9BB1E8DC89997C4CE68 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		23A9C3203F0142FF195D168C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		EFCF5712552D3BBFBB6E4304 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorder.swift; sourceTree = "<group>"; };
+		FFC4EBB2F735A7AD7722FE9E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		969AD00B8675E4704CE85714 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FollowUpService.swift; sourceTree = "<group>"; };
+		A2BAA8E4764A9BDDB62C64AC = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		D47051EA26D5AB4B9AB10CD3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		02854EA7CFA26B4CD3F7357D = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6BE56E04C5B8CE92E334175B = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F487F5B4A95C38E6ACB4033B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveALifeTests.swift; sourceTree = "<group>"; };
+		0B341D873807D2BE7ADD1874 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2B179ABAE07E74F56719D4F1 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveALifeUITests.swift; sourceTree = "<group>"; };
+		6D042534FD0D62D7D41C34FC = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9F175B98D7516620A7EFC3FA = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiveALife.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		05D1552986052A677E718EEA = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LiveALifeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D0AD1EBE6AD46F264C02A50 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LiveALifeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD5D97DDFF088479631D204C = {isa = PBXBuildFile; fileRef = F46C2A6337D07342A18BD88F /* LiveALifeApp.swift */; };
+		8C9155BE6CFAC86E5231C0A3 = {isa = PBXBuildFile; fileRef = D6AF645875C48CE672DF17FE /* ContentView.swift */; };
+		614C4D51EE20A246C028DB00 = {isa = PBXBuildFile; fileRef = EF2E8DFD1A6E3581B41DFA07 /* ComposeView.swift */; };
+		09252A60801334DE98A6A09F = {isa = PBXBuildFile; fileRef = 1B59BCD6DEDB72C231944683 /* ReaderView.swift */; };
+		BC15E3C7B0A0A0CCEDEF9ABE = {isa = PBXBuildFile; fileRef = 8FA8BD00A5B1AF286811A7CF /* Components.swift */; };
+		A875C0E1182E0FC8CFF4F3DF = {isa = PBXBuildFile; fileRef = F43AE9BB1E8DC89997C4CE68 /* Models.swift */; };
+		B99434FC52CEC355AF89FDE9 = {isa = PBXBuildFile; fileRef = 23A9C3203F0142FF195D168C /* LibraryStore.swift */; };
+		36876CE6413BFCE515E3FF62 = {isa = PBXBuildFile; fileRef = EFCF5712552D3BBFBB6E4304 /* AudioRecorder.swift */; };
+		2A80FC988C73DEFBEF28ECA0 = {isa = PBXBuildFile; fileRef = FFC4EBB2F735A7AD7722FE9E /* SpeechService.swift */; };
+		7817AE7B2B5F0029A3C2B422 = {isa = PBXBuildFile; fileRef = 969AD00B8675E4704CE85714 /* FollowUpService.swift */; };
+		FD5C1E28C54839A54F0BF063 = {isa = PBXBuildFile; fileRef = A2BAA8E4764A9BDDB62C64AC /* KeychainStore.swift */; };
+		ED3A0686984A0397FD21BF02 = {isa = PBXBuildFile; fileRef = D47051EA26D5AB4B9AB10CD3 /* Theme.swift */; };
+		7D1DBA83F5517888388F38D2 = {isa = PBXBuildFile; fileRef = 6BE56E04C5B8CE92E334175B /* Assets.xcassets */; };
+		1B7C8E9463B47721C723E889 = {isa = PBXBuildFile; fileRef = F487F5B4A95C38E6ACB4033B /* LiveALifeTests.swift */; };
+		315932C8066A91F44A8EBE0B = {isa = PBXBuildFile; fileRef = 2B179ABAE07E74F56719D4F1 /* LiveALifeUITests.swift */; };
+		33DBE21FFEC4D7631E4F9273 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD5D97DDFF088479631D204C /* LiveALifeApp.swift */,
+				8C9155BE6CFAC86E5231C0A3 /* ContentView.swift */,
+				614C4D51EE20A246C028DB00 /* ComposeView.swift */,
+				09252A60801334DE98A6A09F /* ReaderView.swift */,
+				BC15E3C7B0A0A0CCEDEF9ABE /* Components.swift */,
+				A875C0E1182E0FC8CFF4F3DF /* Models.swift */,
+				B99434FC52CEC355AF89FDE9 /* LibraryStore.swift */,
+				36876CE6413BFCE515E3FF62 /* AudioRecorder.swift */,
+				2A80FC988C73DEFBEF28ECA0 /* SpeechService.swift */,
+				7817AE7B2B5F0029A3C2B422 /* FollowUpService.swift */,
+				FD5C1E28C54839A54F0BF063 /* KeychainStore.swift */,
+				ED3A0686984A0397FD21BF02 /* Theme.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		015916E0E72C2E5C03A51AD6 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D1DBA83F5517888388F38D2 /* Assets.xcassets */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF4514EEB7D017B9291846EE = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0A67BF6F2CB86D280C3C7FF = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B7C8E9463B47721C723E889 /* LiveALifeTests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB7AB52839439D30D9F16B7D = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D10F999022269F4D36FA31E = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6FA99FF1B97F959745266D1 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				315932C8066A91F44A8EBE0B /* LiveALifeUITests.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99C72F0B74AA7A5BC0E2BB5B = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1D4DDD6ED474420A06633A31 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82CF2A43A7100F086D7FCFDD = {
+			isa = PBXGroup;
+			children = (
+				F46C2A6337D07342A18BD88F /* LiveALifeApp.swift */,
+				D6AF645875C48CE672DF17FE /* ContentView.swift */,
+				EF2E8DFD1A6E3581B41DFA07 /* ComposeView.swift */,
+				1B59BCD6DEDB72C231944683 /* ReaderView.swift */,
+				8FA8BD00A5B1AF286811A7CF /* Components.swift */,
+				F43AE9BB1E8DC89997C4CE68 /* Models.swift */,
+				23A9C3203F0142FF195D168C /* LibraryStore.swift */,
+				EFCF5712552D3BBFBB6E4304 /* AudioRecorder.swift */,
+				FFC4EBB2F735A7AD7722FE9E /* SpeechService.swift */,
+				969AD00B8675E4704CE85714 /* FollowUpService.swift */,
+				A2BAA8E4764A9BDDB62C64AC /* KeychainStore.swift */,
+				D47051EA26D5AB4B9AB10CD3 /* Theme.swift */,
+				6BE56E04C5B8CE92E334175B /* Assets.xcassets */,
+				02854EA7CFA26B4CD3F7357D /* Info.plist */,
+			);
+			path = LiveALife;
+			sourceTree = "<group>";
+		};
+		A0937472EE5878FA82CB0F7E = {
+			isa = PBXGroup;
+			children = (
+				F487F5B4A95C38E6ACB4033B /* LiveALifeTests.swift */,
+				0B341D873807D2BE7ADD1874 /* Info.plist */,
+			);
+			path = LiveALifeTests;
+			sourceTree = "<group>";
+		};
+		46E2F6E4A02F03F2B8FB9DCE = {
+			isa = PBXGroup;
+			children = (
+				2B179ABAE07E74F56719D4F1 /* LiveALifeUITests.swift */,
+				6D042534FD0D62D7D41C34FC /* Info.plist */,
+			);
+			path = LiveALifeUITests;
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 = {
+			isa = PBXGroup;
+			children = (
+				9F175B98D7516620A7EFC3FA /* LiveALife.app */,
+				05D1552986052A677E718EEA /* LiveALifeTests.xctest */,
+				0D0AD1EBE6AD46F264C02A50 /* LiveALifeUITests.xctest */,
+			);
+			sourceTree = "<group>";
+		};
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				82CF2A43A7100F086D7FCFDD /* LiveALife */,
+				A0937472EE5878FA82CB0F7E /* LiveALifeTests */,
+				46E2F6E4A02F03F2B8FB9DCE /* LiveALifeUITests */,
+				547D009064F7C3F13BEF3460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A70FD9D345D8368B25D25C24 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		5C2FA7715E692792CDC93DC0 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0615050D04BD2DC4E6CFFAFF = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveALife/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zak.livealife;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		2761849A6D0E26CA4E1817A1 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveALife/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zak.livealife;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		FC45C70AF9BBBC9692F6FCD0 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveALifeTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zak.livealife.livealifetests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LiveALife.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LiveALife";
+			};
+			name = Debug;
+		};
+		3B9DBBBF25E35C4FAE79C30C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveALifeTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zak.livealife.livealifetests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LiveALife.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LiveALife";
+			};
+			name = Release;
+		};
+		9E478C07A4C0F4A1566E6440 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveALifeUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zak.livealife.livealifeuitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = LiveALife;
+			};
+			name = Debug;
+		};
+		03FC6EFCCE0A93CF78817100 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LiveALifeUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zak.livealife.livealifeuitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = LiveALife;
+			};
+			name = Release;
+		};
+		6274E0C0E588DD8101015FC3 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70FD9D345D8368B25D25C24 /* Debug */,
+				5C2FA7715E692792CDC93DC0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A3916763AE9CB67624F00ECC = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0615050D04BD2DC4E6CFFAFF /* Debug */,
+				2761849A6D0E26CA4E1817A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		259BF4564684EE09F4ACC229 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC45C70AF9BBBC9692F6FCD0 /* Debug */,
+				3B9DBBBF25E35C4FAE79C30C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1122C6CED3BECC8ECD8D3E2C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E478C07A4C0F4A1566E6440 /* Debug */,
+				03FC6EFCCE0A93CF78817100 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D7D0EB827AC40B7A0CD5A954 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E3435DDA2687639586BF0B70;
+			remoteInfo = LiveALife;
+		};
+		8678047D32B85C938E34C4D0 = {
+			isa = PBXTargetDependency;
+			target = E3435DDA2687639586BF0B70 /* LiveALife */;
+			targetProxy = D7D0EB827AC40B7A0CD5A954 /* PBXContainerItemProxy */;
+		};
+		418C93BF5C07EAF16CB223DA = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E3435DDA2687639586BF0B70;
+			remoteInfo = LiveALife;
+		};
+		103B7FFCD4C1D25A61371B2A = {
+			isa = PBXTargetDependency;
+			target = E3435DDA2687639586BF0B70 /* LiveALife */;
+			targetProxy = 418C93BF5C07EAF16CB223DA /* PBXContainerItemProxy */;
+		};
+		E3435DDA2687639586BF0B70 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A3916763AE9CB67624F00ECC /* Build configuration list for PBXNativeTarget "LiveALife" */;
+			buildPhases = (
+				33DBE21FFEC4D7631E4F9273 /* Sources */,
+				EF4514EEB7D017B9291846EE /* Frameworks */,
+				015916E0E72C2E5C03A51AD6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+
+			);
+			name = LiveALife;
+			productName = LiveALife;
+			productReference = 9F175B98D7516620A7EFC3FA /* LiveALife.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A700229C3AC2DAE057FE5B27 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 259BF4564684EE09F4ACC229 /* Build configuration list for PBXNativeTarget "LiveALifeTests" */;
+			buildPhases = (
+				F0A67BF6F2CB86D280C3C7FF /* Sources */,
+				CB7AB52839439D30D9F16B7D /* Frameworks */,
+				9D10F999022269F4D36FA31E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8678047D32B85C938E34C4D0 /* PBXTargetDependency */,
+			);
+			name = LiveALifeTests;
+			productName = LiveALifeTests;
+			productReference = 05D1552986052A677E718EEA /* LiveALifeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		678B4DE61235C519CC844609 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1122C6CED3BECC8ECD8D3E2C /* Build configuration list for PBXNativeTarget "LiveALifeUITests" */;
+			buildPhases = (
+				B6FA99FF1B97F959745266D1 /* Sources */,
+				99C72F0B74AA7A5BC0E2BB5B /* Frameworks */,
+				1D4DDD6ED474420A06633A31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				103B7FFCD4C1D25A61371B2A /* PBXTargetDependency */,
+			);
+			name = LiveALifeUITests;
+			productName = LiveALifeUITests;
+			productReference = 0D0AD1EBE6AD46F264C02A50 /* LiveALifeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E3435DDA2687639586BF0B70 = {CreatedOnToolsVersion = 15.0;};
+					A700229C3AC2DAE057FE5B27 = {CreatedOnToolsVersion = 15.0; TestTargetID = E3435DDA2687639586BF0B70;};
+					678B4DE61235C519CC844609 = {CreatedOnToolsVersion = 15.0; TestTargetID = E3435DDA2687639586BF0B70;};
+				};
+			};
+			buildConfigurationList = 6274E0C0E588DD8101015FC3 /* Build configuration list for PBXProject "LiveALife" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E3435DDA2687639586BF0B70 /* LiveALife */,
+				A700229C3AC2DAE057FE5B27 /* LiveALifeTests */,
+				678B4DE61235C519CC844609 /* LiveALifeUITests */,
+			);
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
